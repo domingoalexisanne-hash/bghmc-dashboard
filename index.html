@@ -78,7 +78,6 @@
 <script src="years.js"></script>
 <script>
   (function () {
-    var folder = './';
     var years = window.BGHMC_YEARS || [];
     var wanted = Number(new URLSearchParams(location.search).get('year'));
     var year = years.indexOf(wanted) >= 0 ? wanted : years[0];
