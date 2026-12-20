@@ -78,12 +78,10 @@
 <script src="years.js"></script>
 <script>
   (function () {
-    var years = window.BGHMC_YEARS || [];
-    var wanted = Number(new URLSearchParams(location.search).get('year'));
-    var year = years.indexOf(wanted) >= 0 ? wanted : years[0];
-    var suffix = year ? '_' + year : '';
+    var folder = './';
+    var suffix = '_2026';
     ['data', 'er_services', 'opd_services'].forEach(function (name) {
-      document.write('<script src="' + folder + name + suffix + '.js"><\/script>');
+    document.write('<script src="' + folder + name + suffix + '.js"><\/script>');
     });
     document.write('<script src="' + folder + 'app.js"><\/script>');
   })();
